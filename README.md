@@ -213,19 +213,29 @@ Contributions to this project are welcome! If there is anything you would like t
 
 # Used By
 
-- [satr14's corner](https://new.sx9.is-a.dev/)
+We're honored to be integrated into these awesome applications and tools.
 
-- [LGU timetable](https://www.lgutimetable.online/)
+| Project Name | Type | Link |
+| :--- | :--- | :--- |
+| **GazaAidSync** | Web Application | [https://gaza-aid-sync.vercel.app/](https://gaza-aid-sync.vercel.app/) - [GitHub Repo](https://github.com/barhouum7/gazaaidsync)|
+| **Awesome #FreePalestine🇵🇸 Support Kit** | Open-Source Kit | [GitHub Repository](https://github.com/aminblm/awesome-free-palestine-support-kit/tree/main) |
+| **envio CLI** | Command Line Tool | [GitHub Repository](https://github.com/envio-cli/envio) |
+| **LGU timetable** | Web Service | [https://www.lgutimetable.online/](https://www.lgutimetable.online/) |
+| **Bixat.dev** | Developer Portfolio | [https://bixat.dev](https://bixat.dev) |
+| **satr14's corner** | Personal Site | [https://new.sx9.is-a.dev/](https://new.sx9.is-a.dev/) |
+| **Safouen Turki** | Personal Portfolio | [https://safouen.me](https://safouen.me) |
+| **Amin Boulouma** | Contributor Profile | [https://github.com/aminblm](https://github.com/aminblm) |
 
-- [Safouen Turki](https://safouen.me)
 
-- [Amin Boulouma](https://github.com/aminblm)
+---
 
-- [Awesome #FreePalestine🇵🇸 Support Kit](https://github.com/aminblm/awesome-free-palestine-support-kit/tree/main)
+### Preview: GazaAidSync Integration
 
-- [envio CLI](https://github.com/envio-cli/envio)
+A visual example of this project in action within **GazaAidSync**:
 
-- [Bixat.dev](https://bixat.dev)
+<img width="956" alt="Preview of GazaAidSync utilizing this project" src="https://github.com/user-attachments/assets/cf20f2fb-622e-41de-ab83-a7a8721db0eb" />
 
+
+---
 # License
 This project is currently licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
